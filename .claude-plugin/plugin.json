@@ -1,0 +1,1 @@
+{ "name": "usage-pie", "version": "0.1.0", "license": "MIT", "author": { "name": "bricolage55" }, "description": "入力欄のすぐ上の右端に、5時間枠と週の枠の使用量を円グラフで出す", "types": "./types/index.d.ts" }

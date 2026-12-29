@@ -1,0 +1,5 @@
+{
+  "name": "usage-pie",
+  "owner": { "name": "bricolage55" },
+  "plugins": [{ "name": "usage-pie", "source": "./" }]
+}
